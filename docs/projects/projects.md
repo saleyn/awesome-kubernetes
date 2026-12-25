@@ -190,6 +190,7 @@ Projects
 * [DB Operator](https://github.com/k8sdb/operator)
 * [Elasticsearch](https://github.com/upmc-enterprises/elasticsearch-operator)
 * [etcd](https://github.com/coreos/etcd-operator)
+* [expo](https://github.com/saleyn/expo) - Kubernetes operator for running experimental workloads beside production, with TTL cleanup and optional traffic splitting.
 * [Istio](https://github.com/banzaicloud/istio-operator)
 * [K8s Operator Workshop](https://github.com/lukebond/cc-au-k8s-operators-workshop)
 * [k8s4claw](https://github.com/Prismer-AI/k8s4claw) - Kubernetes operator for managing heterogeneous AI agent runtimes with a single CRD — IPC bus, channel sidecars, auto-updates, and persistence.
